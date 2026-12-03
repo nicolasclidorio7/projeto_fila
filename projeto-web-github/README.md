@@ -12,11 +12,6 @@
 └── README.md
 ```
 
-## Como publicar no GitHub
-
-1. Extraia o arquivo `.zip`.
-2. Abra o terminal na pasta do projeto e execute:
-
 ```bash
 git init
 git add .
