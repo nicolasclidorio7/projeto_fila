@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Projeto Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Projeto<span>Web</span></a>
+      <nav class="nav-links">
+        <a href="#recursos">Recursos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Alternar tema">
+        Tema Escuro
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge">Pronto para GitHub</span>
+        <h1>Estrutura completa com HTML, CSS e JavaScript</h1>
+        <p>
+          Base limpa, responsiva e organizada para você publicar no GitHub, personalizar do seu jeito e evoluir rápido.
+        </p>
+        <div class="hero-actions">
+          <a href="#recursos" class="btn btn-primary">Ver Recursos</a>
+          <a href="#contato" class="btn btn-outline">Testar Formulário</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section">
+      <div class="container">
+        <h2 class="section-title">O que já vem incluído</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>HTML5 Semântico</h3>
+            <p>Marcação limpa, acessível e bem estruturada com <code>header</code>, <code>main</code>, <code>section</code> e <code>footer</code>.</p>
+          </article>
+          <article class="card">
+            <h3>CSS3 Responsivo</h3>
+            <p>Variáveis CSS, layout em grid flexível e alternância entre tema claro e escuro sem dependências externas.</p>
+          </article>
+          <article class="card">
+            <h3>JavaScript Puro</h3>
+            <p>Interatividade nativa com alternância de tema, contador interativo e validação simples de formulário.</p>
+          </article>
+        </div>
+
+        <div class="counter-box">
+          <h3>Contador Interativo</h3>
+          <p>Cliques registrados: <strong id="counter-value">0</strong></p>
+          <div class="counter-buttons">
+            <button id="btn-dec" class="btn btn-outline" type="button">-1</button>
+            <button id="btn-reset" class="btn btn-secondary" type="button">Zerar</button>
+            <button id="btn-inc" class="btn btn-primary" type="button">+1</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Como subir no GitHub</h2>
+        <ol class="steps">
+          <li>Extraia o conteúdo do arquivo <code>.zip</code> em uma pasta no seu computador.</li>
+          <li>Crie um novo repositório vazio no GitHub.</li>
+          <li>Envie os arquivos pela interface web do GitHub ou pelos comandos <code>git init</code>, <code>git add .</code>, <code>git commit -m "feat: projeto inicial"</code> e <code>git push</code>.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="voce@exemplo.com" required />
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+          <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Projeto Web • HTML, CSS &amp; JavaScript</p>
+      <p id="year"></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
