@@ -1,6 +1,6 @@
 # Meu Projeto Web
 
-Projeto inicial estruturado com **HTML5**, **CSS3** e **JavaScript** puro, pronto para baixar, editar e subir no GitHub.
+
 
 ## Estrutura de Pastas
 
